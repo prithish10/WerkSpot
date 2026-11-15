@@ -96,11 +96,11 @@ const zustand = {
     name: typeof gespeichertesFahrzeug.name === 'string'
       ? gespeichertesFahrzeug.name
       : 'IVECO eDaily',
-    typ: ['Lieferwagen', 'Personenwagen', 'Lastwagen']
+    typ: ['Lieferwagen', 'Personenwagen']
       .includes(gespeichertesFahrzeug.typ)
       ? gespeichertesFahrzeug.typ
       : 'Lieferwagen',
-    gewicht: ['Bis 3,5 t', 'Über 3,5 t']
+    gewicht: ['Bis 3,5 t']
       .includes(gespeichertesFahrzeug.gewicht)
       ? gespeichertesFahrzeug.gewicht
       : 'Bis 3,5 t'
@@ -635,7 +635,7 @@ function timerAktualisieren() {
     parkingTimer.gewarnt = true
     timerSpeichern()
     if ('Notification' in window && Notification.permission === 'granted') {
-      new Notification('DeliverySpot – Parking Timer', { body: uebersetzen('Noch 2 Minuten bis zum Ende deiner Erinnerung!') })
+      new Notification('WerkSpot – Parking Timer', { body: uebersetzen('Noch 2 Minuten bis zum Ende deiner Erinnerung!') })
     }
   }
   const zeitElement = document.querySelector('#parking-timer-zeit')
@@ -742,14 +742,14 @@ function googleMapsLink() {
     <a class="button secondary"
       href="https://www.google.com/maps/dir/?${sicher(parameter.toString())}"
       target="_blank" rel="noopener noreferrer">
-      Lieferziel in Google Maps öffnen →
+      Einsatzort in Google Maps öffnen →
     </a>
   `
 }
 function lieferdaten(radius = zustand.radius) {
   return `
     <div class="card">
-      <h2>Deine Lieferung</h2>
+      <h2>Dein Einsatz</h2>
       <dl class="daten">
         <div>
           <dt>Fahrzeugtyp</dt>
@@ -782,7 +782,7 @@ function zonenKarte(zone) {
       <span class="zonenbuchstabe">${sicher(zone.nummer)}</span>
       <span class="zonentext">
         <strong>${sicher(zone.name)}</strong>
-        <span>${zone.meter} m Luftlinie zum Lieferziel</span>
+        <span>${zone.meter} m Luftlinie zum Einsatzort</span>
         <span>Parkdauer und Bedingungen vor Ort prüfen</span>
         <small>
           ${zone.gesperrt
@@ -847,7 +847,7 @@ function adressFavoritenHTML() {
               </button>
             </div>
           `).join('')
-        : '<p class="klein">Speichere eine gefundene Lieferadresse als Favorit.</p>'}
+        : '<p class="klein">Speichere eine gefundene Einsatzadresse als Favorit.</p>'}
     </section>
   `
 }
@@ -862,7 +862,7 @@ function sucheAbbrechen() {
 function geheZu(seite, merken = true) {
   if (zustand.laedt) sucheAbbrechen()
   if (zustand.seite === 21 && seite !== 21) navStoppen()
-  // Ansichten mit Lieferziel nur nach erfolgreicher Suche öffnen.
+  // Ansichten mit Einsatzort nur nach erfolgreicher Suche öffnen.
   if (seite >= 2 && seite <= 21 && seite !== 18 && seite !== 19 && seite !== 20 && !zustand.position) {
     seite = 1
   }
@@ -981,25 +981,25 @@ function seitenInhalt() {
     return `
       <section class="start-hero">
   <span class="start-eyebrow">
-    INTELLIGENTE LIEFERUNG · BERN
+    PARKIEREN FÜRS HANDWERK · BERN
   </span>
 
-  <h1>Dein nächster Stopp.</h1>
+  <h1>Dein Parkplatz am Einsatzort.</h1>
 
   <p>
-    Finde eine passende Parkmöglichkeit für deine
-    Lieferung und navigiere direkt dorthin.
+    Finde Parkmöglichkeiten in der Nähe deines Einsatzorts
+    und navigiere direkt dorthin.
   </p>
 
   <div class="start-standort">
     ${icon('pin')}
-    <span>Für Lieferungen in der Stadt Bern</span>
+    <span>Für Handwerksbetriebe in der Stadt Bern</span>
   </div>
 </section>
       <form id="adressformular" class="card adressformular start-suche">
-        <h2>Wo möchtest du liefern?</h2>
+        <h2>Wo ist dein Einsatzort?</h2>
         <label class="sr-only" for="adresse">
-          Lieferadresse in der Stadt Bern
+          Einsatzadresse in der Stadt Bern
         </label>
         <input id="adresse" name="adresse" type="text"
           placeholder="Strasse und Hausnummer, Bern"
@@ -1015,10 +1015,10 @@ function seitenInhalt() {
           ${zustand.laedt ? 'disabled' : ''}>
           ${zustand.laedt
             ? 'Adresse wird gesucht …'
-            : 'Ladezonen finden →'}
+            : 'Parkplätze finden →'}
         </button>
         ${zustand.laedt
-          ? '<p class="klein" role="status">Deine Lieferadresse wird geprüft.</p>'
+          ? '<p class="klein" role="status">Deine Einsatzadresse wird geprüft.</p>'
           : ''}
         ${zustand.fehler
           ? `<p class="fehlermeldung" role="alert">
@@ -1048,9 +1048,9 @@ function seitenInhalt() {
     return `
       <section class="ds-lieferung-planen">
         <header class="ds-lieferung-kopf">
-          <span class="ds-lieferung-eyebrow">LIEFERUNG PLANEN · BERN</span>
-          <h1>Wohin geht die Lieferung?</h1>
-          <p>Prüfe dein Lieferziel und starte danach die Parkplatzsuche.</p>
+          <span class="ds-lieferung-eyebrow">PARKPLATZSUCHE · BERN</span>
+          <h1>Wo möchtest du parkieren?</h1>
+          <p>Prüfe dein Einsatzort und starte danach die Parkplatzsuche.</p>
         </header>
         <section class="ds-lieferung-adresse">
           <span class="ds-lieferung-label">DEINE ADRESSE</span>
@@ -1058,7 +1058,7 @@ function seitenInhalt() {
             <span class="ds-lieferung-adressicon">${icon('pin')}</span>
             <span class="ds-lieferung-adresstext">
               <strong>${sicher(zustand.adresse)}</strong>
-              <small>Lieferadresse ändern</small>
+              <small>Einsatzadresse ändern</small>
             </span>
             <span class="ds-lieferung-chevron" aria-hidden="true">›</span>
           </button>
@@ -1066,7 +1066,7 @@ function seitenInhalt() {
         <section class="ds-lieferung-details">
           <div class="ds-lieferung-detailskopf">
             <span class="ds-lieferung-detailsicon">${icon('fahrzeug')}</span>
-            <h2>Deine Lieferung</h2>
+            <h2>Dein Einsatz</h2>
           </div>
           <dl class="ds-lieferung-tabelle">
             <div><dt>Fahrzeugtyp</dt><dd>${sicher(zustand.fahrzeug.typ)}</dd></div>
@@ -1077,7 +1077,7 @@ function seitenInhalt() {
           </dl>
         </section>
         <div class="ds-lieferung-aktionen">
-          ${knopf('Ladezonen anzeigen →', 'ergebnisse')}
+          ${knopf('Parkplätze anzeigen →', 'ergebnisse')}
           ${knopf(
             gemerkt ? '♥ Adresse gespeichert' : '♡ Adresse als Favorit speichern',
             'adresse-merken', 'secondary'
@@ -1100,7 +1100,7 @@ function seitenInhalt() {
           ? 'Zonen vergleichen'
           : seite === 7
             ? 'Passende Zonen in deiner Nähe'
-            : 'Ladezonen in der Nähe',
+            : 'Parkplätze in der Nähe',
         `${zustand.adresse} · Suchradius ${zustand.radius} m`
       )}
       ${tabs(seite === 4 ? 'liste' : 'karte')}
@@ -1124,7 +1124,7 @@ function seitenInhalt() {
               true
             )
           : hinweis(
-              'Offizielle Standortkoordinaten, keine bestätigten Ladezonen. Nutzung und Beschilderung vor Ort prüfen.'
+              'Erfasste Parkplatzstandorte, keine bestätigte Verfügbarkeit. Nutzung und Beschilderung vor Ort prüfen.'
             )}
       ${zustand.radius === 150 ? knopf('Radius auf 500 m erweitern', 'erweitern') : ''}
       ${liste.length === 0
@@ -1175,12 +1175,12 @@ function seitenInhalt() {
       <section class="ds-detail-header">
         <span class="ds-detail-eyebrow">STANDORTDETAILS · BERN</span>
         <h1>${sicher(zone.name)}</h1>
-        <p>Erfasste Parkfläche in der Nähe deines Lieferziels.</p>
+        <p>Erfasste Parkfläche in der Nähe deines Einsatzorts.</p>
       </section>
-      <section class="ds-detail-summary" aria-label="Entfernung zum Lieferziel">
+      <section class="ds-detail-summary" aria-label="Entfernung zum Einsatzort">
         <div class="ds-detail-zoneid">${sicher(zone.nummer)}</div>
         <div class="ds-detail-summarytext">
-          <span>ENTFERNUNG ZUM LIEFERZIEL</span>
+          <span>ENTFERNUNG ZUM EINSATZORT</span>
           <strong>${sicher(zone.meter)} m <small>Luftlinie</small></strong>
           <p>${sicher(zustand.adresse)}</p>
         </div>
@@ -1197,7 +1197,7 @@ function seitenInhalt() {
         <dl class="ds-detail-facts">
           <div><dt>Belegung</dt><dd>Unbekannt</dd></div>
           <div><dt>Erlaubte Parkdauer</dt><dd>Beschilderung vor Ort prüfen</dd></div>
-          <div><dt>Parkgebühren</dt><dd>Kostenlos bis 60 min</dd></div>
+          <div><dt>Parkgebühren</dt><dd>Vor Ort prüfen</dd></div>
           <div><dt>Gesamtgewicht</dt><dd>Bis 3,5 t</dd></div>
         </dl>
       </section>
@@ -1233,7 +1233,7 @@ function seitenInhalt() {
             </div>
           </div>
           <div class="ds-weg-distance">
-            <span>Entfernung zum Lieferziel</span>
+            <span>Entfernung zum Einsatzort</span>
             <strong>${zone.meter} m</strong>
           </div>
           <p>Luftlinie · Keine berechnete Fahrstrecke</p>
@@ -1245,7 +1245,7 @@ function seitenInhalt() {
         </section>
         <section class="ds-weg-facts">
           <h2>Parkinformationen</h2>
-          <div><span>Parkgebühren</span><strong>Kostenlos bis 60 min</strong></div>
+          <div><span>Parkgebühren</span><strong>Vor Ort prüfen</strong></div>
           <div><span>Erlaubte Parkdauer</span><strong>Vor Ort prüfen</strong></div>
         </section>
         <div class="ds-weg-actions">
@@ -1253,7 +1253,7 @@ function seitenInhalt() {
           ${googleMapsLink()}
           ${knopf('Ich bin angekommen', 'angekommen')}
           ${alternativeZone() ? knopf(`Alternative: ${alternativeZone().name}`, `zone:${alternativeZone().id}`, 'secondary') : ''}
-          ${knopf('Stopp verwerfen', 'verwerfen', 'soft')}
+          ${knopf('Parkplatzauswahl verwerfen', 'verwerfen', 'soft')}
         </div>
       </section>
     `
@@ -1264,7 +1264,7 @@ function seitenInhalt() {
     return `
       <section class="ds-ankunft">
         <header class="ds-ankunft-kopf">
-          <span class="ds-ankunft-eyebrow">LIEFERSTOPP · BERN</span>
+          <span class="ds-ankunft-eyebrow">PARKIEREN · BERN</span>
           <h1>Du bist angekommen.</h1>
           <p>Prüfe den Standort und starte bei Bedarf deine Parkerinnerung.</p>
         </header>
@@ -1272,14 +1272,14 @@ function seitenInhalt() {
         <section class="ds-ankunft-hero">
           <div class="ds-ankunft-icon">${icon('pin')}</div>
           <div class="ds-ankunft-hero-text">
-            <small>DEIN LIEFERSTOPP</small>
+            <small>DEIN PARKPLATZ</small>
             <strong>${sicher(zone.name)}</strong>
             <span>Parkfläche ${sicher(zone.id)}</span>
           </div>
         </section>
 
         <section class="ds-ankunft-checkliste">
-          <h2>Vor dem Entladen prüfen</h2>
+          <h2>Vor dem Parkieren prüfen</h2>
           <div class="ds-ankunft-check">${icon('check')}<span>Ist die Parkfläche tatsächlich nutzbar?</span></div>
           <div class="ds-ankunft-check">${icon('check')}<span>Passt die Beschilderung zum Fahrzeug?</span></div>
           <div class="ds-ankunft-check">${icon('check')}<span>Bleiben Zufahrten und Wege frei?</span></div>
@@ -1288,10 +1288,10 @@ function seitenInhalt() {
         <section class="ds-ankunft-timer">${timerKarte()}</section>
 
         <div class="ds-ankunft-aktionen">
-          ${knopf('Lieferung abschliessen ✓', 'abschliessen')}
+          ${knopf('Parkvorgang beenden ✓', 'abschliessen')}
           ${knopf('Problem melden', 'seite:15', 'secondary')}
           ${alternativeZone() ? knopf(`Andere Parkfläche: ${alternativeZone().name}`, `zone:${alternativeZone().id}`, 'secondary') : ''}
-          ${knopf('Stopp verwerfen', 'verwerfen', 'secondary')}
+          ${knopf('Parkplatzauswahl verwerfen', 'verwerfen', 'secondary')}
         </div>
       </section>
     `
@@ -1302,7 +1302,7 @@ function seitenInhalt() {
     return `
       ${titel(
         zone.name,
-        `${zone.meter} m zum Lieferziel · aktuell gesperrt`
+        `${zone.meter} m zum Einsatzort · aktuell gesperrt`
       )}
       ${kartenHTML()}
       <span class="badge gesperrt">Gesperrt</span>
@@ -1315,7 +1315,7 @@ function seitenInhalt() {
       </div>
       ${hinweis(
         'Diese Zone ist wegen einer Baustelle nicht nutzbar. ' +
-        'Wähle eine andere Ladezone für deinen Stopp.',
+        'Wähle einen anderen Parkplatz für deinen Einsatz.',
         true
       )}
       <div class="aktionen unten">
@@ -1332,7 +1332,7 @@ function seitenInhalt() {
       ],
       [
         'Sperrung vor Ort',
-        'Die Ladezone ist aktuell nicht zugänglich.'
+        'Der Parkplatz ist aktuell nicht zugänglich.'
       ],
       [
         'Angaben stimmen nicht',
@@ -1366,7 +1366,7 @@ function seitenInhalt() {
 
         <div class="ds-problem-hinweis">
           ${icon('info')}
-          <p>Wenn du hier nicht entladen kannst, wähle eine andere Zone.</p>
+          <p>Wenn du hier nicht parkieren kannst, wähle einen anderen Parkplatz.</p>
         </div>
 
         <div class="ds-problem-aktionen">
@@ -1393,11 +1393,11 @@ function seitenInhalt() {
             <h2>Wie geht es weiter?</h2>
           </div>
           <div class="ds-meldung-grund">${sicher(zustand.meldung)}</div>
-          <p>Prüfe eine andere Ladezone für deine aktuelle Lieferung.</p>
+          <p>Prüfe einen anderen Parkplatz für deinen aktuellen Einsatz.</p>
         </section>
 
         <div class="ds-meldung-aktionen">
-          ${knopf('Andere Ladezone finden', 'ergebnisse')}
+          ${knopf('Anderen Parkplatz finden', 'ergebnisse')}
           ${knopf('Zur Startseite', 'start', 'secondary')}
         </div>
       </section>
@@ -1408,9 +1408,9 @@ function seitenInhalt() {
     return `
       <section class="ds-erfolg-seite">
         <header class="ds-erfolg-kopf">
-          <span class="ds-erfolg-eyebrow">LIEFERSTOPP · ABGESCHLOSSEN</span>
-          <h1>Lieferung abgeschlossen</h1>
-          <p>Dein Lieferstopp ist beendet.</p>
+          <span class="ds-erfolg-eyebrow">PARKVORGANG · ABGESCHLOSSEN</span>
+          <h1>Parkvorgang abgeschlossen</h1>
+          <p>Dein Parkvorgang ist beendet.</p>
         </header>
 
         <section class="ds-erfolg-hero" aria-label="Erfolgreich abgeschlossen">
@@ -1418,7 +1418,7 @@ function seitenInhalt() {
           <div class="ds-erfolg-hero-text">
             <span>ERFOLGREICH ERLEDIGT</span>
             <h2>Geschafft!</h2>
-            <p>Deine Lieferung ist abgeschlossen.</p>
+            <p>Dein Parkvorgang ist abgeschlossen.</p>
           </div>
         </section>
 
@@ -1426,15 +1426,15 @@ function seitenInhalt() {
           <div class="ds-erfolg-adresskopf">
             <span class="ds-erfolg-standorticon">${icon('pin')}</span>
             <div>
-              <small>ABGESCHLOSSENER LIEFERSTOPP</small>
-              <strong>${sicher(zustand.adresse || 'Lieferadresse')}</strong>
+              <small>ABGESCHLOSSENER PARKVORGANG</small>
+              <strong>${sicher(zustand.adresse || 'Einsatzadresse')}</strong>
             </div>
           </div>
-          <span class="ds-erfolg-status">${icon('check')} Lieferung abgeschlossen</span>
+          <span class="ds-erfolg-status">${icon('check')} Parkvorgang abgeschlossen</span>
         </section>
 
         <div class="ds-erfolg-aktionen">
-          ${knopf('Nächste Lieferung planen', 'neu')}
+          ${knopf('Nächsten Parkplatz suchen', 'neu')}
           ${knopf('Zur Startseite', 'start', 'secondary')}
         </div>
       </section>
@@ -1482,9 +1482,9 @@ function seitenInhalt() {
   if (seite === 19) {
     return `
       <section class="ds-profil-head">
-        <span class="ds-profil-eyebrow">DEIN LIEFERFAHRZEUG</span>
+        <span class="ds-profil-eyebrow">DEIN FAHRZEUG</span>
         <h1>Fahrzeugprofil</h1>
-        <p>Verwalte deine Fahrzeugangaben für die Lieferplanung.</p>
+        <p>Verwalte dein Fahrzeug für die Parkplatzsuche.</p>
       </section>
       <section class="ds-fahrzeug-hero">
         <div class="ds-fahrzeug-icon">${icon('fahrzeug')}</div>
@@ -1504,7 +1504,7 @@ function seitenInhalt() {
         <div class="ds-fahrzeug-feld">
           <label for="fahrzeugtyp">Fahrzeugtyp</label>
           <select id="fahrzeugtyp" name="typ">
-            ${['Lieferwagen', 'Personenwagen', 'Lastwagen'].map((typ) => `
+            ${['Lieferwagen', 'Personenwagen'].map((typ) => `
               <option value="${typ}" ${zustand.fahrzeug.typ === typ ? 'selected' : ''}>${typ}</option>
             `).join('')}
           </select>
@@ -1512,13 +1512,13 @@ function seitenInhalt() {
         <div class="ds-fahrzeug-feld">
           <label for="fahrzeuggewicht">Gesamtgewicht</label>
           <select id="fahrzeuggewicht" name="gewicht">
-            ${['Bis 3,5 t', 'Über 3,5 t'].map((gewicht) => `
+            ${['Bis 3,5 t'].map((gewicht) => `
               <option value="${gewicht}" ${zustand.fahrzeug.gewicht === gewicht ? 'selected' : ''}>${gewicht}</option>
             `).join('')}
           </select>
         </div>
         <p class="ds-fahrzeug-hinweis">Zulässiges Gewicht und örtliche Parkbedingungen vor dem Halten prüfen.</p>
-        <button class="button primary ds-fahrzeug-speichern" type="submit">Speichern und Lieferung planen →</button>
+        <button class="button primary ds-fahrzeug-speichern" type="submit">Speichern und Parkplatz suchen →</button>
       </form>
     `
   }
@@ -1526,26 +1526,26 @@ function seitenInhalt() {
   return `
     <div class="ds-info-page">
       <header class="ds-info-hero">
-        <div class="ds-info-eyebrow">DELIVERYSPOT · HILFE</div>
+        <div class="ds-info-eyebrow">WERKSPOT · HILFE</div>
         <h1>Gut zu wissen</h1>
-        <p>Dein Begleiter für eine übersichtliche Lieferplanung in Bern.</p>
+        <p>Dein Begleiter für die Parkplatzsuche am Einsatzort in Bern.</p>
         <div class="ds-info-hero-bottom">${icon('info')} <span>Einfach planen. Sicher vor Ort prüfen.</span></div>
       </header>
 
       <section class="ds-info-section" aria-labelledby="ds-info-ablauf">
-        <h2 id="ds-info-ablauf" class="ds-info-section-title">So funktioniert DeliverySpot</h2>
+        <h2 id="ds-info-ablauf" class="ds-info-section-title">So funktioniert WerkSpot</h2>
         <div class="ds-info-steps">
           <article class="ds-info-step">
             <span class="ds-info-step-number">1.</span>
-            <div><h3>Lieferziel auswählen</h3><p>Gib Strasse und Hausnummer in der Stadt Bern ein.</p></div>
+            <div><h3>Einsatzort auswählen</h3><p>Gib Strasse und Hausnummer in der Stadt Bern ein.</p></div>
           </article>
           <article class="ds-info-step">
             <span class="ds-info-step-number">2.</span>
-            <div><h3>Ladezonen vergleichen</h3><p>Prüfe Entfernung, bekannte Angaben und die Beschilderung.</p></div>
+            <div><h3>Parkplätze vergleichen</h3><p>Prüfe Entfernung, bekannte Angaben und die Beschilderung.</p></div>
           </article>
           <article class="ds-info-step">
             <span class="ds-info-step-number">3.</span>
-            <div><h3>Stopp planen und liefern</h3><p>Wähle eine Parkfläche und prüfe sie bei deiner Ankunft.</p></div>
+            <div><h3>Parkplatz wählen und parkieren</h3><p>Wähle eine Parkfläche und prüfe sie bei deiner Ankunft.</p></div>
           </article>
         </div>
       </section>
@@ -1554,11 +1554,11 @@ function seitenInhalt() {
         <h2 id="ds-info-fragen" class="ds-info-section-title">Häufige Fragen</h2>
         <div class="ds-info-faq-list">
           <article class="ds-info-faq"><h3>Ist eine Zone automatisch frei?</h3><p>Nein. Die Belegung prüfst du vor Ort.</p></article>
-          <article class="ds-info-faq"><h3>Kann ich einen Platz reservieren?</h3><p>Nein. Deine Auswahl plant nur den Stopp.</p></article>
-          <article class="ds-info-faq"><h3>Was öffnet der Google-Maps-Button?</h3><p>Die Routenplanung zu deiner gefundenen Lieferadresse.</p></article>
+          <article class="ds-info-faq"><h3>Kann ich einen Platz reservieren?</h3><p>Nein. Deine Auswahl reserviert keinen Parkplatz.</p></article>
+          <article class="ds-info-faq"><h3>Was öffnet der Google-Maps-Button?</h3><p>Die Routenplanung zu deiner gefundenen Einsatzadresse.</p></article>
         </div>
       </section>
-      <div class="ds-info-actions">${knopf('Lieferung planen', 'start')}</div>
+      <div class="ds-info-actions">${knopf('Parkplatzsuche starten', 'start')}</div>
     </div>
   `
 }
@@ -1647,17 +1647,17 @@ function rendern() {
   app.innerHTML = `
     <div class="app" data-seite="${zustand.seite}">
       <div class="statuszeile">
-        <span>LIEFERN. EINFACHER.</span>
+        <span>EINFACHER PARKIEREN</span>
         <span>${uhrzeit()}</span>
       </div>
       <header class="kopf">
         ${zustand.seite === 1
-          ? '<span class="logo">D</span>'
+          ? '<span class="logo">W</span>'
           : `
             <button class="zurueck" data-action="zurueck"
               aria-label="Zurück">←</button>
           `}
-        <strong>DeliverySpot</strong>
+        <strong>WerkSpot</strong>
         <span class="stadt">Bern</span>
       </header>
       <main>
@@ -1738,7 +1738,7 @@ function karteZeichnen() {
     fillColor: '#fff',
     fillOpacity: 1
   }).addTo(karte)
-  ziel.bindTooltip('Lieferziel', {
+  ziel.bindTooltip('Einsatzort', {
     permanent: true,
     direction: 'top'
   })
@@ -2095,8 +2095,9 @@ app.addEventListener('submit', (event) => {
     const daten = new FormData(event.target)
     zustand.fahrzeug = {
       name: String(daten.get('name')).trim() || 'Mein Fahrzeug',
-      typ: String(daten.get('typ')),
-      gewicht: String(daten.get('gewicht'))
+      typ: ['Lieferwagen', 'Personenwagen'].includes(String(daten.get('typ')))
+        ? String(daten.get('typ')) : 'Lieferwagen',
+      gewicht: 'Bis 3,5 t'
     }
     speichern('ds-fahrzeug', zustand.fahrzeug)
     geheZu(zustand.position ? 2 : 1)
