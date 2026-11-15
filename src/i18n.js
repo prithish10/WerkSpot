@@ -510,7 +510,7 @@ export function uebersetzen(value) {
 
 export function spracheAnwenden(startseite, neuRendern) {
   document.documentElement.lang = aktuelleSprache
-  document.title = 'DeliverySpot · Bern'
+  document.title = "WerkSpot | Bern";
 
   const app = document.querySelector('#app')
   if (!app) return
