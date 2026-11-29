@@ -360,7 +360,7 @@ if (route) {
   }
 
   if (restzeit) {
-    restzeit.textContent = `${minuten} Min.`
+    restzeit.textContent = uebersetzen(`${minuten} Min.`)
   }
 
   if (ankunft) {
@@ -380,7 +380,7 @@ if (route) {
   const info = document.querySelector('#nav-route-info')
   const hinweis = document.querySelector('#nav-hinweis')
   const naechste = navNaechsterSchritt()
-  if (info) info.textContent = route ? `${navDistanz(route.distance)} · ca. ${Math.max(1, Math.round(route.duration / 60))} Min. (Routing-Schätzung)` : 'Route wird vorbereitet …'
+  if (info) info.textContent = route ? uebersetzen(`${navDistanz(route.distance)} · ca. ${Math.max(1, Math.round(route.duration / 60))} Min. (Routing-Schätzung)`) : uebersetzen('Route wird vorbereitet …')
   if (hinweis) hinweis.textContent = naechste ? `${navText(naechste.text)} · ${navDistanz(naechste.distanz)}` : navText('Warte auf GPS und Route …')
   if (navigationLive.stimme && naechste && navigationLive.letzterHinweis !== naechste.index && naechste.distanz < 250 && 'speechSynthesis' in window) {
     navigationLive.letzterHinweis = naechste.index
@@ -635,7 +635,7 @@ function timerAktualisieren() {
     parkingTimer.gewarnt = true
     timerSpeichern()
     if ('Notification' in window && Notification.permission === 'granted') {
-      new Notification('WerkSpot – Parking Timer', { body: uebersetzen('Noch 2 Minuten bis zum Ende deiner Erinnerung!') })
+      new Notification(uebersetzen('WerkSpot – Parking Timer'), { body: uebersetzen('Noch 2 Minuten bis zum Ende deiner Erinnerung!') })
     }
   }
   const zeitElement = document.querySelector('#parking-timer-zeit')
@@ -1699,7 +1699,7 @@ function rendern() {
       })
       // Label komplett aus dem DOM entfernen, nicht nur visuell ausblenden.
       auswahlBereich.querySelector('label')?.remove()
-      auswahl.setAttribute('aria-label', 'Sprache auswählen')
+      auswahl.setAttribute('aria-label', uebersetzen('Sprache auswählen'))
       auswahlBereich.classList.add('ds-header-language')
       ziel.appendChild(auswahlBereich)
     }
@@ -1721,7 +1721,7 @@ function karteZeichnen() {
   }).addTo(karte)
   if (istNavigation) {
     const punkt = navigationLive.ziel
-    if (punkt) L.marker(punkt).addTo(karte).bindTooltip('Parkplatz', { permanent: true })
+    if (punkt) L.marker(punkt).addTo(karte).bindTooltip(uebersetzen('Parkplatz'), { permanent: true })
     if (punkt) karte.setView(punkt, 15)
     navigationLive.marker = null
     navigationLive.linie = null
@@ -1738,7 +1738,7 @@ function karteZeichnen() {
     fillColor: '#fff',
     fillOpacity: 1
   }).addTo(karte)
-  ziel.bindTooltip('Einsatzort', {
+  ziel.bindTooltip(uebersetzen('Einsatzort'), {
     permanent: true,
     direction: 'top'
   })
@@ -1996,7 +1996,7 @@ app.addEventListener('click', (event) => {
         zoneOeffnen(eintrag.standortId)
       } else {
         geheZu(18)
-        window.alert('Dieser gespeicherte Standort ist in den aktuellen Standortdaten nicht mehr vorhanden.')
+        window.alert(uebersetzen('Dieser gespeicherte Standort ist in den aktuellen Standortdaten nicht mehr vorhanden.'))
       }
       break
     }

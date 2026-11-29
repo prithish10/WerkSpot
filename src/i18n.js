@@ -387,6 +387,81 @@ Gespeicherte Parkflächen | Emplacements enregistrés | Parcheggi salvati | Plaz
 Aus Merkliste entfernen | Retirer des favoris | Rimuovi dai salvati | Allontanar dals favurits | Remove from saved
 Parkfläche aus Merkliste entfernen | Retirer l’emplacement des favoris | Rimuovi il parcheggio dai salvati | Allontanar il plaz da parcar dals favurits | Remove parking space from saved
 Sprache auswählen | Choisir la langue | Scegli la lingua | Tscherner la lingua | Select language
+
+EINFACHER PARKIEREN | STATIONNEZ PLUS FACILEMENT | PARCHEGGIA PIÙ FACILMENTE | PARCAR PLI SIMPEL | PARK MORE EASILY
+PARKIEREN FÜRS HANDWERK · BERN | STATIONNEMENT POUR LES ARTISANS · BERNE | PARCHEGGI PER ARTIGIANI · BERNA | PARCAR PER IL MASTREGN · BERNA | PARKING FOR TRADESPEOPLE · BERN
+Dein Parkplatz am Einsatzort. | Votre place près du lieu d’intervention. | Il tuo parcheggio vicino al luogo di lavoro. | Tes plaz da parcar al lieu da lavur. | Parking near your job site.
+Finde Parkmöglichkeiten in der Nähe deines Einsatzorts und navigiere direkt dorthin. | Trouvez des places de stationnement près de votre intervention et laissez-vous guider jusqu’à elles. | Trova parcheggi vicino al luogo di lavoro e raggiungili con la navigazione. | Chatta plazs da parcar damanaivel da tes lieu da lavur e lascha ta manar là. | Find parking near your job site and navigate straight there.
+Für Handwerksbetriebe in der Stadt Bern | Pour les entreprises artisanales de la ville de Berne | Per le imprese artigiane della città di Berna | Per manaschis da mastergn en la citad da Berna | For trades businesses in the city of Bern
+Wo ist dein Einsatzort? | Où se trouve votre lieu d’intervention ? | Dove si trova il luogo di lavoro? | Nua sa chatta tes lieu da lavur? | Where is your job site?
+Einsatzadresse in der Stadt Bern | Adresse de l’intervention en ville de Berne | Indirizzo del lavoro nella città di Berna | Adressa dal lieu da lavur en la citad da Berna | Job site address in the city of Bern
+Parkplätze finden → | Trouver des places de stationnement → | Trova parcheggi → | Chattar plazs da parcar → | Find parking →
+Deine Einsatzadresse wird geprüft. | Vérification de l’adresse de votre intervention. | Verifica dell’indirizzo del luogo di lavoro. | Tia adressa dal lieu da lavur vegn examinada. | Checking your job site address.
+Speichere eine gefundene Einsatzadresse als Favorit. | Enregistrez une adresse d’intervention dans vos favoris. | Salva un indirizzo di lavoro tra i preferiti. | Memorisescha ina adressa dal lieu da lavur sco favurit. | Save a job site address as a favourite.
+PARKPLATZSUCHE · BERN | RECHERCHE DE PARKING · BERNE | RICERCA PARCHEGGIO · BERNA | TSCHERTGA DA PARCADIS · BERNA | PARKING SEARCH · BERN
+Wo möchtest du parkieren? | Où souhaitez-vous stationner ? | Dove vuoi parcheggiare? | Nua vuls ti parcar? | Where would you like to park?
+Prüfe dein Einsatzort und starte danach die Parkplatzsuche. | Vérifiez votre lieu d’intervention, puis lancez la recherche de parking. | Verifica il luogo di lavoro, poi avvia la ricerca del parcheggio. | Controllescha tes lieu da lavur e cumenza lura la tschertga da parcadis. | Check your job site, then start searching for parking.
+Einsatzadresse ändern | Modifier l’adresse d’intervention | Modifica l’indirizzo del luogo di lavoro | Midar l’adressa dal lieu da lavur | Change job site address
+Dein Einsatz | Votre intervention | Il tuo intervento | Tia lavur | Your job
+Einsatzort in Google Maps öffnen → | Ouvrir le lieu d’intervention dans Google Maps → | Apri il luogo di lavoro in Google Maps → | Avrir il lieu da lavur en Google Maps → | Open job site in Google Maps →
+Parkplätze anzeigen → | Afficher les places de stationnement → | Mostra i parcheggi → | Mussar ils plazs da parcar → | Show parking spaces →
+Parkplätze in der Nähe | Places de stationnement à proximité | Parcheggi nelle vicinanze | Plazs da parcar en la vischinanza | Nearby parking spaces
+Erfasste Parkplatzstandorte, keine bestätigte Verfügbarkeit. Nutzung und Beschilderung vor Ort prüfen. | Emplacements répertoriés, sans disponibilité confirmée. Vérifiez les conditions d’utilisation et la signalisation sur place. | Parcheggi registrati, disponibilità non confermata. Verifica le condizioni d’uso e i segnali sul posto. | Plazs da parcar registrads, senza disponibilitad confermada. Controlla las cundiziuns e la signalisaziun al lieu. | Recorded parking locations, availability not confirmed. Check permitted use and signs on site.
+PARKIEREN · BERN | STATIONNEMENT · BERNE | PARCHEGGIO · BERNA | PARCAR · BERNA | PARKING · BERN
+Erfasste Parkfläche in der Nähe deines Einsatzorts. | Emplacement répertorié près de votre lieu d’intervention. | Parcheggio registrato vicino al luogo di lavoro. | Plaz da parcar registrà damanaivel da tes lieu da lavur. | Recorded parking space near your job site.
+ENTFERNUNG ZUM EINSATZORT | DISTANCE JUSQU’AU LIEU D’INTERVENTION | DISTANZA DAL LUOGO DI LAVORO | DISTANZA FIN AL LIEU DA LAVUR | DISTANCE TO JOB SITE
+Entfernung zum Einsatzort | Distance jusqu’au lieu d’intervention | Distanza dal luogo di lavoro | Distanza fin al lieu da lavur | Distance to job site
+DEIN PARKPLATZ | VOTRE PLACE DE STATIONNEMENT | IL TUO PARCHEGGIO | TES PLAZ DA PARCAR | YOUR PARKING SPACE
+Vor dem Parkieren prüfen | À vérifier avant de stationner | Da verificare prima di parcheggiare | Controllar avant da parcar | Check before parking
+Parkvorgang beenden ✓ | Terminer le stationnement ✓ | Termina la sosta ✓ | Terminar il parcar ✓ | Finish parking ✓
+Parkplatzauswahl verwerfen | Annuler la sélection du parking | Annulla la scelta del parcheggio | Annullar la tscherna dal parcadi | Discard parking selection
+Diese Zone ist wegen einer Baustelle nicht nutzbar. Wähle einen anderen Parkplatz für deinen Einsatz. | Cette zone est inaccessible en raison de travaux. Choisissez un autre parking pour votre intervention. | Questa zona non è utilizzabile a causa di lavori. Scegli un altro parcheggio per il tuo intervento. | Questa zona n’è betg utilisabla pervia d’in plazzal. Tscherna in auter plaz da parcar per tia lavur. | This zone is unavailable due to construction work. Choose another parking space for your job.
+Der Parkplatz ist aktuell nicht zugänglich. | Le parking est actuellement inaccessible. | Il parcheggio non è attualmente accessibile. | Il parcadi n’è actualmain betg accessibel. | The parking space is currently inaccessible.
+Wenn du hier nicht parkieren kannst, wähle einen anderen Parkplatz. | Si vous ne pouvez pas stationner ici, choisissez un autre parking. | Se non puoi parcheggiare qui, scegli un altro parcheggio. | Sche ti na pos betg parcar qua, tscherna in auter parcadi. | If you cannot park here, choose another parking space.
+Prüfe einen anderen Parkplatz für deinen aktuellen Einsatz. | Vérifiez un autre parking pour votre intervention actuelle. | Verifica un altro parcheggio per il tuo intervento attuale. | Controllescha in auter parcadi per tia lavur actuala. | Check another parking space for your current job.
+Anderen Parkplatz finden | Trouver un autre parking | Trova un altro parcheggio | Chattar in auter parcadi | Find another parking space
+PARKVORGANG · ABGESCHLOSSEN | STATIONNEMENT · TERMINÉ | SOSTA · TERMINATA | PARCAR · TERMINÀ | PARKING · COMPLETED
+Parkvorgang abgeschlossen | Stationnement terminé | Sosta terminata | Parcar terminà | Parking completed
+Dein Parkvorgang ist beendet. | Votre stationnement est terminé. | La tua sosta è terminata. | Tes parcar è terminà. | Your parking session has ended.
+Dein Parkvorgang ist abgeschlossen. | Votre stationnement est terminé. | La tua sosta è stata completata. | Tes parcar è terminà. | Your parking session is complete.
+ABGESCHLOSSENER PARKVORGANG | STATIONNEMENT TERMINÉ | SOSTA TERMINATA | PARCAR TERMINÀ | COMPLETED PARKING SESSION
+Nächsten Parkplatz suchen | Chercher une autre place de stationnement | Cerca il prossimo parcheggio | Tschertgar il proxim parcadi | Find your next parking space
+Ältere Parkfläche | Ancien emplacement de stationnement | Parcheggio precedente | Plaz da parcar anteriur | Older parking space
+DEIN FAHRZEUG | VOTRE VÉHICULE | IL TUO VEICOLO | TES VEHICHEL | YOUR VEHICLE
+Verwalte dein Fahrzeug für die Parkplatzsuche. | Gérez votre véhicule pour la recherche de parking. | Gestisci il tuo veicolo per la ricerca dei parcheggi. | Administriescha tes vehichel per la tschertga da parcadis. | Manage your vehicle for parking searches.
+Speichern und Parkplatz suchen → | Enregistrer et chercher un parking → | Salva e cerca un parcheggio → | Memorisar e tschertgar in parcadi → | Save and find parking →
+WERKSPOT · HILFE | WERKSPOT · AIDE | WERKSPOT · AIUTO | WERKSPOT · AGID | WERKSPOT · HELP
+Dein Begleiter für die Parkplatzsuche am Einsatzort in Bern. | Votre assistant pour trouver un parking près de votre intervention à Berne. | Il tuo assistente per trovare parcheggio vicino al luogo di lavoro a Berna. | Tes agid per tschertgar in parcadi al lieu da lavur a Berna. | Your guide to finding parking near job sites in Bern.
+So funktioniert WerkSpot | Comment fonctionne WerkSpot | Come funziona WerkSpot | Uschia funcziuna WerkSpot | How WerkSpot works
+Einsatzort auswählen | Choisir le lieu d’intervention | Seleziona il luogo di lavoro | Tscherner il lieu da lavur | Choose job site
+Parkplätze vergleichen | Comparer les places de stationnement | Confronta i parcheggi | Cumparegliar ils parcadis | Compare parking spaces
+Parkplatz wählen und parkieren | Choisir une place et stationner | Scegli il parcheggio e parcheggia | Tscherner in parcadi e parcar | Choose a space and park
+Nein. Deine Auswahl reserviert keinen Parkplatz. | Non. Votre sélection ne réserve aucune place. | No. La tua scelta non prenota alcun parcheggio. | Na. Tia tscherna na reservescha nagin parcadi. | No. Selecting a space does not make a reservation.
+Die Routenplanung zu deiner gefundenen Einsatzadresse. | L’itinéraire vers l’adresse d’intervention trouvée. | Il percorso verso l’indirizzo di lavoro trovato. | La ruta vers l’adressa dal lieu da lavur chattada. | Directions to your selected job site address.
+Parkplatzsuche starten | Lancer la recherche de parking | Avvia la ricerca del parcheggio | Cumenzar la tschertga da parcadis | Start parking search
+Parkplatz | Parking | Parcheggio | Parcadi | Parking
+Einsatzort | Lieu d’intervention | Luogo di lavoro | Lieu da lavur | Job site
+Dieser gespeicherte Standort ist in den aktuellen Standortdaten nicht mehr vorhanden. | Cet emplacement enregistré ne figure plus dans les données de localisation actuelles. | Questo parcheggio salvato non è più presente nei dati attuali. | Quest lieu memorisà na sa chatta betg pli en las datas actualas. | This saved parking space is no longer present in the current location data.
+Mein Fahrzeug | Mon véhicule | Il mio veicolo | Mes vehichel | My vehicle
+{zahl} m Luftlinie zum Einsatzort | {zahl} m à vol d’oiseau du lieu d’intervention | {zahl} m in linea d’aria dal luogo di lavoro | {zahl} m en lingia directa dal lieu da lavur | {zahl} m straight-line distance to job site
+{zahl} m zum Einsatzort | {zahl} m du lieu d’intervention | {zahl} m dal luogo di lavoro | {zahl} m dal lieu da lavur | {zahl} m to job site
+⏱ Parking Timer · Zone {id} · {zeit} → | ⏱ Minuteur de stationnement · Zone {id} · {zeit} → | ⏱ Timer parcheggio · Zona {id} · {zeit} → | ⏱ Timer da parcar · Zona {id} · {zeit} → | ⏱ Parking timer · Zone {id} · {zeit} →
+Zone {id} · {zeit} verbleibend | Zone {id} · {zeit} restantes | Zona {id} · {zeit} rimanenti | Zona {id} · {zeit} restantas | Zone {id} · {zeit} remaining
+Parkfläche | Emplacement de stationnement | Parcheggio | Plaz da parcar | Parking space
+Einsatzadresse | Adresse d’intervention | Indirizzo di lavoro | Adressa dal lieu da lavur | Job site address
+Erfolgreich abgeschlossen | Terminé avec succès | Completato con successo | Terminà cun success | Successfully completed
+Parkplätze | Places de stationnement | Parcheggi | Parcadis | Parking spaces
+Dein Parkplatz | Votre place de stationnement | Il tuo parcheggio | Tes plaz da parcar | Your parking space
+Parkvorgang | Stationnement | Sosta | Parcar | Parking session
+Meldegrund auswählen | Choisir le motif du signalement | Scegli il motivo della segnalazione | Tscherner il motiv da l’annunzia | Select report reason
+Wähle einen anderen Parkplatz für deinen Einsatz. | Choisissez un autre parking pour votre intervention. | Scegli un altro parcheggio per il tuo intervento. | Tscherna in auter parcadi per tia lavur. | Choose another parking space for your job.
+Sperrung · Details → | Fermeture · Détails → | Chiusura · Dettagli → | Serrada · Detagls → | Closure · Details →
+Belegung unbekannt · Details → | Disponibilité inconnue · Détails → | Disponibilità sconosciuta · Dettagli → | Disponibilitad nunenconuschenta · Detagls → | Availability unknown · Details →
+⏱ Parking Timer · Zone {id} · | ⏱ Minuteur de stationnement · Zone {id} · | ⏱ Timer parcheggio · Zona {id} · | ⏱ Timer da parcar · Zona {id} · | ⏱ Parking timer · Zone {id} ·
+{zahl} Minuten (Maximum) | {zahl} minutes (maximum) | {zahl} minuti (massimo) | {zahl} minutas (maximum) | {zahl} minutes (maximum)
+Parking Timer | Minuteur de stationnement | Timer parcheggio | Timer da parcar | Parking timer
+WerkSpot – Parking Timer | WerkSpot – Minuteur de stationnement | WerkSpot – Timer parcheggio | WerkSpot – Timer da parcar | WerkSpot – Parking timer
+ca. {zahl} Min. (Routing-Schätzung) | env. {zahl} min (estimation d’itinéraire) | circa {zahl} min (stima del percorso) | ca. {zahl} min. (stimaziun da la ruta) | approx. {zahl} min (route estimate)
 `.trim()
 
 // Kleine Schreibkorrektur für lateinische Buchstaben.
@@ -435,6 +510,9 @@ bereinigteTexte.split('\n').filter((zeile) => zeile.trim() !== '').forEach((zeil
   }
 })
 
+// Spezifischere Platzhalter-Vorlagen müssen zuerst geprüft werden.
+muster.sort((a, b) => b.regex.source.length - a.regex.source.length)
+
 export function sprachLocale() {
   return sprachen.find(
     (sprache) => sprache.code === aktuelleSprache
@@ -458,16 +536,8 @@ export function uebersetzen(value) {
     ergebnis = direkt[aktuelleSprache]
   }
 
-  // Zusammengesetzte Angaben einzeln übersetzen.
-  // Beispiel: "Kostenlos · Max. 20 Min."
-  if (!ergebnis && normal.includes(' · ')) {
-    ergebnis = normal
-      .split(' · ')
-      .map((teil) => uebersetzen(teil))
-      .join(' · ')
-  }
-
-  // Zahlen und Buchstaben in dynamischen Texten einsetzen.
+  // Zahlen und Buchstaben zuerst in vollständigen dynamischen Texten
+  // einsetzen, bevor zusammengesetzte Angaben aufgeteilt werden.
   if (!ergebnis) {
     for (const vorlage of muster) {
       const treffer = normal.match(vorlage.regex)
@@ -484,6 +554,15 @@ export function uebersetzen(value) {
 
       break
     }
+  }
+
+  // Zusammengesetzte Angaben einzeln übersetzen.
+  // Beispiel: "Kostenlos · Max. 20 Min."
+  if (!ergebnis && normal.includes(' · ')) {
+    ergebnis = normal
+      .split(' · ')
+      .map((teil) => uebersetzen(teil))
+      .join(' · ')
   }
 
   // Dynamische Fahrzeugangaben (z. B. "Lieferwagen · Bis 3,5 t")
